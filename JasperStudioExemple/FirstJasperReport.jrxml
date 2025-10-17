@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Blank_A4_3" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="671ebb70-5bbf-4d09-aaf2-67c4749570b3">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="New Data Adapter (2)"/>
+	<queryString language="xPath">
+		<![CDATA[/Year2021/holydays]]>
+	</queryString>
+	<field name="COUNTRY" class="java.lang.String">
+		<property name="net.sf.jasperreports.xpath.field.expression" value="COUNTRY"/>
+		<fieldDescription><![CDATA[COUNTRY]]></fieldDescription>
+	</field>
+	<field name="DATE" class="java.lang.String">
+		<property name="net.sf.jasperreports.xpath.field.expression" value="DATE"/>
+		<fieldDescription><![CDATA[DATE]]></fieldDescription>
+	</field>
+	<field name="NAME" class="java.lang.String">
+		<property name="net.sf.jasperreports.xpath.field.expression" value="NAME"/>
+		<fieldDescription><![CDATA[NAME]]></fieldDescription>
+	</field>
+	<group name="COUNTRY">
+		<groupExpression><![CDATA[$F{COUNTRY}]]></groupExpression>
+	</group>
+	<group name="DATE">
+		<groupExpression><![CDATA[$F{DATE}]]></groupExpression>
+	</group>
+	<group name="NAME">
+		<groupExpression><![CDATA[$F{NAME}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="150" splitType="Stretch">
+			<image>
+				<reportElement x="220" y="20" width="340" height="130" uuid="6e3fc511-aa16-404a-957b-64c758fc4706"/>
+				<imageExpression><![CDATA["C:/Users/crme288/Downloads/1.png"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="20" y="30" width="100" height="35" uuid="a991a179-1d8b-4068-81bd-bc43eb67d024"/>
+				<textElement>
+					<font fontName="Arial Black" size="18"/>
+				</textElement>
+				<text><![CDATA[Holidays]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="80" splitType="Stretch">
+			<staticText>
+				<reportElement mode="Opaque" x="330" y="40" width="180" height="40" backcolor="#C1D7D9" uuid="afb3e00d-13ff-437c-86b3-af9f1ee6970b">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="28795f10-04c9-4d87-9977-bf44b313ae86"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<text><![CDATA[DATE]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Opaque" x="70" y="40" width="110" height="40" backcolor="#C1D7D9" uuid="f8564e6c-0800-4379-b013-a9016f80364a">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c2eb0f63-dfbd-49e2-8e75-e52a6c75628c"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<text><![CDATA[COUNTRY]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Opaque" x="180" y="40" width="150" height="40" backcolor="#C1D7D9" uuid="1f952dce-692c-4903-b8bb-af73e35f1591">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="edc5acc7-4ed6-49fe-b42d-436ad88367c9"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<text><![CDATA[NAME]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="30" splitType="Stretch">
+			<textField evaluationTime="Column">
+				<reportElement stretchType="RelativeToTallestObject" isPrintRepeatedValues="false" x="330" y="0" width="180" height="30" uuid="5afffe9d-add2-4652-abb0-76cdb88275ad">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="28795f10-04c9-4d87-9977-bf44b313ae86"/>
+				</reportElement>
+				<box padding="0">
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{DATE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="70" y="0" width="110" height="30" uuid="011e1a5c-5165-4d67-a890-0bdba09b1660">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c2eb0f63-dfbd-49e2-8e75-e52a6c75628c"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{COUNTRY}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="180" y="0" width="150" height="30" uuid="1134fb85-f99c-4559-a22b-c0ce75fc5838">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="edc5acc7-4ed6-49fe-b42d-436ad88367c9"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{NAME}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
